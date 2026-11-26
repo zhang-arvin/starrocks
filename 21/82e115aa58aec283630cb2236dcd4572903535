@@ -1,0 +1,30 @@
+fe/fe-core/src/main/java/com/starrocks/catalog/CatalogRecycleBin.java
+  h_3b6e9f02d1d4dc 55,147-153,162-166,173,274-279,283-284,398-399,537,541,545,796-797,924,942-944,963,972,1009,1014,1025-1030,1033,1163,1184,1204,1230,1284,1315-1331,1447-1448,1788
+fe/fe-core/src/main/java/com/starrocks/catalog/RecyclePartitionInfo.java
+  h_3b6e9f02d1d4dc 36-42,81-84,91-108,170
+fe/fe-core/src/main/java/com/starrocks/lake/LakeTableHelper.java
+  h_3b6e9f02d1d4dc 280-320,333-342,344-346
+fe/fe-core/src/main/java/com/starrocks/lake/RecycleLakeDeletedPartitionInfo.java
+  h_3b6e9f02d1d4dc 1-182
+fe/fe-core/src/main/java/com/starrocks/persist/gson/internal/RuntimeTypeAdapterTypes.java
+  h_3b6e9f02d1d4dc 300-302
+fe/fe-core/src/main/java/com/starrocks/server/LocalMetastore.java
+  h_3b6e9f02d1d4dc 5966-5977
+fe/fe-core/src/test/java/com/starrocks/catalog/CatalogRecycleBinTest.java
+  h_3b6e9f02d1d4dc 106
+fe/fe-core/src/test/java/com/starrocks/catalog/RecyclePartitionInfoTest.java
+  h_3b6e9f02d1d4dc 54
+fe/fe-core/src/test/java/com/starrocks/lake/RecycleLakeDeletedPartitionInfoTest.java
+  h_3b6e9f02d1d4dc 1-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "2182e115aa58aec283630cb2236dcd4572903535",
+  "prompts": {},
+  "humans": {
+    "h_3b6e9f02d1d4dc": {
+      "author": "zhang-arvin <arvin.zhang@htx-inc.com>"
+    }
+  }
+}
