@@ -1,0 +1,20 @@
+fe/fe-core/src/main/java/com/starrocks/qe/StmtExecutor.java
+  h_3b6e9f02d1d4dc 1095-1098,1101
+fe/fe-core/src/main/java/com/starrocks/sql/analyzer/AuthorizerStmtVisitor.java
+  h_3b6e9f02d1d4dc 46,146,305,335-340,505-561
+fe/fe-core/src/test/java/com/starrocks/qe/StmtExecutorNewTest.java
+  h_3b6e9f02d1d4dc 236-258
+fe/fe-core/src/test/java/com/starrocks/sql/analyzer/PrivilegeCheckerTest.java
+  h_3b6e9f02d1d4dc 1568-1638
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "650870fb0dff8d7eec3770da1d5f14ad9bd009de",
+  "prompts": {},
+  "humans": {
+    "h_3b6e9f02d1d4dc": {
+      "author": "zhang-arvin <arvin.zhang@htx-inc.com>"
+    }
+  }
+}
